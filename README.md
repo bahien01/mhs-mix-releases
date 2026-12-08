@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/og-image-1.8.2.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
+  <img src="https://mix.minhhien.vn/img/og-image-1.8.3.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
 </p>
 
 # MHS Mix
@@ -10,7 +10,16 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
-## Có gì mới ở bản 1.8.2
+## Có gì mới ở bản 1.8.3
+
+- **Delay tiếng cho input thiết bị âm thanh** (micro, soundcard, tiếng máy tính, card ASIO): 0 – 5000 ms, để khớp tiếng với hình đến chậm hơn (camera qua bộ chuyển đổi, mạng, màn LED) hoặc với loa ở xa. ⚙ Cài đặt input → trang **Delay**: kéo thanh trượt, gõ số ms hoặc bấm nút nhanh 40 / 80 / 120 / 200 / 500 ms.
+- Đổi được khi đang lên sóng, không bị tiếng "bụp". Ô input hiện ⏳ kèm số ms khi đang có delay. Lưu cùng project. Đồng hồ đo, tai nghe, mọi bus, record và livestream đều nhận tiếng đã trễ.
+
+<p align="center">
+  <img src="https://mix.minhhien.vn/img/input-delay.png" alt="Trang Delay của input micro" width="70%">
+</p>
+
+### Bản 1.8.2
 
 - **Sửa lỗi cập nhật**: bản 1.8.0 / 1.8.1 bấm "Cập nhật ngay" bị báo "Một file của bản cũ vẫn đang được dùng". Bấm cập nhật lại là lên 1.8.2 bình thường, Mix tự cài và mở lại đúng project. Nếu vẫn không được, thông báo ghi rõ phần mềm nào đang giữ thư mục Mix.
 - Bản 1.8.2 gồm mọi thay đổi của 1.8.1 bên dưới.
@@ -43,7 +52,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 | **Mỗi input** | Layer và transform (hình trong hình, xoay 3D, crop), làm mịn da (AI hoặc vùng màu), color key, trigger theo thời gian và sự kiện |
 | **Chuyển cảnh** | CUT, FADE, Quick Play, 4 lớp overlay; đổi riêng một output mà không động vào Program |
 | **Output** | Không giới hạn, mỗi output một độ phân giải và nguồn riêng (Program, Preview, một input, Multiview); slice ghép màn LED; ra màn hình, card Blackmagic, NDI, camera ảo |
-| **Âm thanh** | Master, tai nghe và 7 bus A–G, mỗi bus một thiết bị ra; gain, lọc trầm, gate, EQ 31 băng có RTA, compressor, plugin VST3, send riêng từng bus, tiếng theo hình (AFV) |
+| **Âm thanh** | Master, tai nghe và 7 bus A–G, mỗi bus một thiết bị ra; delay tiếng 0–5000 ms, gain, lọc trầm, gate, EQ 31 băng có RTA, compressor, plugin VST3, send riêng từng bus, tiếng theo hình (AFV) |
 | **Record / livestream** | Nhiều luồng song song; NVIDIA NVENC, Intel Quick Sync hoặc CPU; MP4 an toàn khi mất điện, MKV, MOV; YouTube, Facebook, RTMP / RTMPS, SRT; chịu mạng yếu, tự nối lại, tự hạ / tăng bitrate; nhiều nền tảng dùng chung một encoder |
 | **Điều khiển** | Phím tắt theo danh mục, bàn MIDI (nút, fader, knob tua timeline, đèn nút theo trạng thái thật), Stream Deck; đèn tally Naya, giả lập ATEM, vMix TCP |
 | **Project** | Lưu toàn bộ vào một file `.mixproj`, tự lưu mỗi 20 giây, khôi phục khi tắt đột ngột |
