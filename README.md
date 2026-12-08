@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/og-image-1.8.1.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
+  <img src="https://mix.minhhien.vn/img/og-image-1.8.2.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
 </p>
 
 # MHS Mix
@@ -10,7 +10,12 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
-## Có gì mới ở bản 1.8.1
+## Có gì mới ở bản 1.8.2
+
+- **Sửa lỗi cập nhật**: bản 1.8.0 / 1.8.1 bấm "Cập nhật ngay" bị báo "Một file của bản cũ vẫn đang được dùng". Bấm cập nhật lại là lên 1.8.2 bình thường, Mix tự cài và mở lại đúng project. Nếu vẫn không được, thông báo ghi rõ phần mềm nào đang giữ thư mục Mix.
+- Bản 1.8.2 gồm mọi thay đổi của 1.8.1 bên dưới.
+
+### Bản 1.8.1
 
 - **Ẩn con trỏ chuột khi chụp màn hình / cửa sổ**: chuột phải lên ô input → "Hiện con trỏ chuột", bỏ tích là ẩn ngay, kể cả khi input đang lên sóng (hoặc ⚙ Cài đặt input → trang Chụp màn hình / Chụp cửa sổ). Màn hình đứng yên cũng ẩn ngay. Mặc định vẫn hiện; lựa chọn lưu cùng project.
 - **Color key giữ trọn màu trắng, xám, đen**: sửa lỗi lấy màu bằng "Chọn màu trên hình" trên phông xanh hơi nhạt làm áo trắng, chữ trắng bị trong suốt một phần. Nút Xanh lá / Xanh dương key như cũ.
