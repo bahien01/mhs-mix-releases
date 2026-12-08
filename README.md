@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/og-image-1.8.0.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
+  <img src="https://mix.minhhien.vn/img/og-image-1.8.1.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
 </p>
 
 # MHS Mix
@@ -10,7 +10,12 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
-## Có gì mới ở bản 1.8.0
+## Có gì mới ở bản 1.8.1
+
+- **Ẩn con trỏ chuột khi chụp màn hình / cửa sổ**: chuột phải lên ô input → "Hiện con trỏ chuột", bỏ tích là ẩn ngay, kể cả khi input đang lên sóng (hoặc ⚙ Cài đặt input → trang Chụp màn hình / Chụp cửa sổ). Màn hình đứng yên cũng ẩn ngay. Mặc định vẫn hiện; lựa chọn lưu cùng project.
+- **Color key giữ trọn màu trắng, xám, đen**: sửa lỗi lấy màu bằng "Chọn màu trên hình" trên phông xanh hơi nhạt làm áo trắng, chữ trắng bị trong suốt một phần. Nút Xanh lá / Xanh dương key như cũ.
+
+### Bản 1.8.0
 
 - **Color key cho từng input**: key phông xanh lá / xanh dương hoặc một màu bất kỳ. Bấm thẳng lên hình để lấy màu. Tách màu mép như bộ key chuyên nghiệp: tóc, ngón tay giữ trọn, không còn viền đen.
 - **Làm mịn da theo vùng màu**: chọn AI nhận khuôn mặt (như trước) hoặc làm mịn mọi chỗ có màu da đã chọn, không trễ hình.
@@ -29,7 +34,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 | | |
 |---|---|
-| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, đồng hồ, trang web, màu, test pattern, chụp màn hình / cửa sổ |
+| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, đồng hồ, trang web, màu, test pattern, chụp màn hình / cửa sổ (ẩn / hiện con trỏ chuột) |
 | **Mỗi input** | Layer và transform (hình trong hình, xoay 3D, crop), làm mịn da (AI hoặc vùng màu), color key, trigger theo thời gian và sự kiện |
 | **Chuyển cảnh** | CUT, FADE, Quick Play, 4 lớp overlay; đổi riêng một output mà không động vào Program |
 | **Output** | Không giới hạn, mỗi output một độ phân giải và nguồn riêng (Program, Preview, một input, Multiview); slice ghép màn LED; ra màn hình, card Blackmagic, NDI, camera ảo |
