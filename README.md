@@ -6,7 +6,7 @@
 
 Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiện và livestream trên Windows. Canvas kích thước tuỳ ý, số output không giới hạn và giữ nguyên chất lượng hình.
 
-**[⬇ Tải MHS Mix 1.8.0](https://github.com/bahien01/mhs-mix-releases/releases/download/v1.8.0/MHS_MIX_v1.8.0_Setup.exe)** (bộ cài Windows 10 / 11, 64-bit, 586 MB) · [Mọi phiên bản](https://github.com/bahien01/mhs-mix-releases/releases) · **[Hướng dẫn sử dụng đầy đủ](https://mix.minhhien.vn/)**
+**[⬇ Tải MHS Mix bản mới nhất](https://github.com/bahien01/mhs-mix-releases/releases/latest/download/MHS_MIX_Setup.exe)** (bộ cài Windows 10 / 11, 64-bit) · [Mọi phiên bản](https://github.com/bahien01/mhs-mix-releases/releases) · **[Hướng dẫn sử dụng đầy đủ](https://mix.minhhien.vn/)**
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
@@ -18,7 +18,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 - **Camera ảo**: chạy cả Windows 10 (không cần quyền admin); thêm / bớt tới 16 camera, mỗi camera lấy một output; fps theo canvas.
 - **Tự cập nhật**: có bản mới thì thanh công cụ hiện nút báo, bấm là tải, cài và mở lại đúng project đang làm.
 
-Đang dùng 1.7.1 trở về trước: tải bộ cài 1.8.0 ở trên và cài đè một lần. Từ 1.8.0 trở đi Mix tự báo khi có bản mới.
+Đang dùng 1.7.1 trở về trước: tải bộ cài ở trên và cài đè một lần. Từ 1.8.0 trở đi Mix tự báo khi có bản mới.
 
 <p align="center">
   <img src="https://mix.minhhien.vn/img/input-key.png" alt="Trang Color key" width="48%">
@@ -59,7 +59,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 ## Cài đặt
 
-1. Tải `MHS_MIX_v1.8.0_Setup.exe` ở trên (hoặc ở mục **Assets** của [bản mới nhất](https://github.com/bahien01/mhs-mix-releases/releases/latest)).
+1. Tải `MHS_MIX_Setup.exe` ở trên (hoặc ở mục **Assets** của [bản mới nhất](https://github.com/bahien01/mhs-mix-releases/releases/latest)).
 2. Chạy bộ cài. Bộ cài đã có sẵn .NET và Visual C++ runtime, không cần quyền admin, cài cho tài khoản Windows hiện tại.
 3. Cài đè lên bản cũ được; project và cài đặt giữ nguyên.
 
