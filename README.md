@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/og-image-1.8.3.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
+  <img src="https://mix.minhhien.vn/img/og-image-1.8.4.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
 </p>
 
 # MHS Mix
@@ -10,7 +10,12 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
-## Có gì mới ở bản 1.8.3
+## Có gì mới ở bản 1.8.4
+
+- **Thao tác trực tiếp trên input trang web**: chuột phải lên ô input web → "Thao tác trên trang web..." (hoặc ⚙ Cài đặt input → trang Trang web). Bấm, kéo, lăn chuột và gõ phím vào trang như trên trình duyệt (gõ tiếng Việt bằng Unikey / EVKey được) để đăng nhập, bấm nút, nhập tên, chọn mục. Hiện ngay trên input, kể cả khi đang lên sóng. Ô chọn xổ xuống hiện đúng, con trỏ đổi theo trang, link tab mới mở ngay trong input.
+- **Tiếng của trang web vào bàn trộn**: sửa lỗi tiếng trang web (video, nhạc trên trang) không vào được Mix. Tiếng chỉ đi qua bàn trộn (fader, mute, bus, record, livestream), không phát thẳng ra loa máy tính. Kênh tiếng có sẵn từ đầu.
+
+### Bản 1.8.3
 
 - **Delay tiếng cho input thiết bị âm thanh** (micro, soundcard, tiếng máy tính, card ASIO): 0 – 5000 ms, để khớp tiếng với hình đến chậm hơn (camera qua bộ chuyển đổi, mạng, màn LED) hoặc với loa ở xa. ⚙ Cài đặt input → trang **Delay**: kéo thanh trượt, gõ số ms hoặc bấm nút nhanh 40 / 80 / 120 / 200 / 500 ms.
 - Đổi được khi đang lên sóng, không bị tiếng "bụp". Ô input hiện ⏳ kèm số ms khi đang có delay. Lưu cùng project. Đồng hồ đo, tai nghe, mọi bus, record và livestream đều nhận tiếng đã trễ.
@@ -48,7 +53,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 | | |
 |---|---|
-| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, đồng hồ, trang web, màu, test pattern, chụp màn hình / cửa sổ (ẩn / hiện con trỏ chuột) |
+| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, đồng hồ, trang web (thao tác chuột / phím, có tiếng), màu, test pattern, chụp màn hình / cửa sổ (ẩn / hiện con trỏ chuột) |
 | **Mỗi input** | Layer và transform (hình trong hình, xoay 3D, crop), làm mịn da (AI hoặc vùng màu), color key, trigger theo thời gian và sự kiện |
 | **Chuyển cảnh** | CUT, FADE, Quick Play, 4 lớp overlay; đổi riêng một output mà không động vào Program |
 | **Output** | Không giới hạn, mỗi output một độ phân giải và nguồn riêng (Program, Preview, một input, Multiview); slice ghép màn LED; ra màn hình, card Blackmagic, NDI, camera ảo |
