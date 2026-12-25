@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/og-image-1.8.4.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
+  <img src="https://mix.minhhien.vn/img/og-image-1.11.0.png" alt="MHS Mix - hướng dẫn sử dụng" width="800">
 </p>
 
 # MHS Mix
@@ -10,7 +10,50 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 
 > Repo này chỉ chứa các bản phát hành (bộ cài và thông tin cập nhật). Mã nguồn không ở đây.
 
-## Có gì mới ở bản 1.8.4
+## Có gì mới ở bản 1.11.0
+
+- **Giao diện riêng cho canvas dọc** (vd 1080x1920): input bên trái, Preview / Program và âm thanh bên phải, hai khung hình to hơn hẳn. Mix tự đổi theo canvas; canvas ngang giữ như cũ.
+- **Ô input dạng dọc**: hình đứng bên trái, các nút bên phải.
+- **Đảo ngược hiệu ứng** cho chữ / lower third: tick một lần, khi tắt chữ biến mất đúng theo chiều ngược lại lúc vào.
+- Khung Preview / Program hẹp vẫn luôn thấy thời gian còn lại của video.
+
+<p align="center">
+  <img src="https://mix.minhhien.vn/img/main-doc.png" alt="Màn hình chính với canvas dọc 1080x1920" width="80%">
+</p>
+
+### Bản 1.10.0
+
+- **Giao diện mới**: Preview / Program trải hết chiều ngang, input và âm thanh nằm dưới; kéo vạch để chia chỗ.
+- **Mixer fader dọc**, tách được thành cửa sổ riêng.
+- **Chia tab cho input**: một input nằm được ở nhiều tab.
+- **Chữ chạy (ticker) và after credit**: 4 hướng, chỉnh tốc độ, số lần lặp.
+- **Thiết kế chữ gọn trong một trang**: có hoàn tác, bảng nội dung dán từ Excel, kho 61 mẫu.
+
+<p align="center">
+  <img src="https://mix.minhhien.vn/img/title-designer.png" alt="Trang thiết kế chữ / lower third" width="48%">
+  <img src="https://mix.minhhien.vn/img/title-templates.png" alt="Kho mẫu chữ" width="48%">
+</p>
+
+### Bản 1.9.0 – 1.9.2
+
+- **Hết rớt khung khi live và ghi hình** do khung xem trên giao diện; có nhật ký `stream.log` để tìm nguyên nhân khi có sự cố.
+- **Layer có viền màu và bo góc**; trang Layer gọn, có khung xem trực tiếp, nút xoay 90°.
+- **Zoom**: chỉ cần bấm "Đăng nhập Zoom", không phải tạo app riêng.
+- **Camera ảo**: Windows 10 có sẵn 4 camera kể cả khi chưa mở Mix; Windows 11 theo đúng kích thước / tốc độ khung mới.
+
+### Bản 1.8.5 – 1.8.9
+
+- **Output ra màn hình / LED không còn bị đứng hình**: Mix tự kiểm tra và tự dựng lại; máy không ngủ, màn không tắt khi Mix chạy.
+- **Đổi nguồn input (change source)**: giữ nguyên số, tên, layer, chỉnh màu, phím tắt.
+- **Phím tắt bám theo input** khi kéo đổi chỗ.
+- **Camera tự kết nối lại** khi mất tín hiệu.
+- **Xoay Z 90°** (camera ngang trên canvas 9:16) phủ kín khung; làm mịn da AI bám theo khuôn mặt nhanh hơn.
+- **Color correction và effect từng input**: kiểu Lumetri, có curves, bánh xe màu, HSL Secondary, làm mờ, LUT `.cube` / `.3dl`.
+
+<details>
+<summary><b>Các bản cũ hơn (1.8.0 – 1.8.4)</b></summary>
+
+### Bản 1.8.4
 
 - **Thao tác trực tiếp trên input trang web**: chuột phải lên ô input web → "Thao tác trên trang web..." (hoặc ⚙ Cài đặt input → trang Trang web). Bấm, kéo, lăn chuột và gõ phím vào trang như trên trình duyệt (gõ tiếng Việt bằng Unikey / EVKey được) để đăng nhập, bấm nút, nhập tên, chọn mục. Hiện ngay trên input, kể cả khi đang lên sóng. Ô chọn xổ xuống hiện đúng, con trỏ đổi theo trang, link tab mới mở ngay trong input.
 - **Tiếng của trang web vào bàn trộn**: sửa lỗi tiếng trang web (video, nhạc trên trang) không vào được Mix. Tiếng chỉ đi qua bàn trộn (fader, mute, bus, record, livestream), không phát thẳng ra loa máy tính. Kênh tiếng có sẵn từ đầu.
@@ -49,12 +92,15 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
   <img src="https://mix.minhhien.vn/img/input-beauty-color.png" alt="Làm mịn da theo vùng màu" width="48%">
 </p>
 
+</details>
+
 ## Tính năng
 
 | | |
 |---|---|
-| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, đồng hồ, trang web (thao tác chuột / phím, có tiếng), màu, test pattern, chụp màn hình / cửa sổ (ẩn / hiện con trỏ chuột) |
-| **Mỗi input** | Layer và transform (hình trong hình, xoay 3D, crop), làm mịn da (AI hoặc vùng màu), color key, trigger theo thời gian và sự kiện |
+| **Input** | Video (giải mã GPU, Mark In / Out, lặp, Auto), danh sách phát, DeckLink SDI / HDMI, capture USB / webcam, NDI, Zoom (mỗi người một input sạch), luồng mạng RTSP / SRT / RTMP / HLS, micro / soundcard / ASIO / tiếng máy tính, ảnh, PowerPoint, chữ / lower third, chữ chạy, đồng hồ, trang web (thao tác chuột / phím, có tiếng), màu, test pattern, chụp màn hình / cửa sổ (ẩn / hiện con trỏ chuột) |
+| **Mỗi input** | Layer và transform (hình trong hình, xoay 3D, crop, viền, bo góc), làm mịn da (AI hoặc vùng màu), color key, color correction, làm mờ, LUT, trigger theo thời gian và sự kiện |
+| **Giao diện** | Tự đổi bố cục theo canvas ngang / dọc, kéo vạch chia chỗ, chia tab cho input, mixer tách thành cửa sổ riêng |
 | **Chuyển cảnh** | CUT, FADE, Quick Play, 4 lớp overlay; đổi riêng một output mà không động vào Program |
 | **Output** | Không giới hạn, mỗi output một độ phân giải và nguồn riêng (Program, Preview, một input, Multiview); slice ghép màn LED; ra màn hình, card Blackmagic, NDI, camera ảo |
 | **Âm thanh** | Master, tai nghe và 7 bus A–G, mỗi bus một thiết bị ra; delay tiếng 0–5000 ms, gain, lọc trầm, gate, EQ 31 băng có RTA, compressor, plugin VST3, send riêng từng bus, tiếng theo hình (AFV) |
@@ -63,7 +109,7 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 | **Project** | Lưu toàn bộ vào một file `.mixproj`, tự lưu mỗi 20 giây, khôi phục khi tắt đột ngột |
 
 <p align="center">
-  <img src="https://mix.minhhien.vn/img/main.png" alt="Màn hình chính của MHS Mix" width="100%">
+  <img src="https://mix.minhhien.vn/img/main.png?v=1.11.0" alt="Màn hình chính của MHS Mix" width="100%">
 </p>
 
 ## Yêu cầu máy
@@ -77,8 +123,8 @@ Phần mềm trộn hình và tiếng trực tiếp cho hội thảo, sự kiệ
 | NDI vào / ra | NDI 6 Runtime |
 | Card Blackmagic | Desktop Video 14.5 trở lên |
 | PowerPoint | Microsoft PowerPoint |
-| Camera ảo | Windows 11: bấm "Cài camera ảo" lần đầu, đồng ý UAC. Windows 10: không cần cài |
-| Zoom | App Meeting SDK (Client ID / Secret) |
+| Camera ảo | Windows 11: bấm "Cài camera ảo" lần đầu, đồng ý UAC. Windows 10: có sẵn sau khi cài Mix |
+| Zoom | Tài khoản Zoom, bấm "Đăng nhập Zoom" |
 | Bàn MIDI | Driver của hãng (đa số bàn cắm USB là chạy) |
 
 ## Cài đặt
@@ -99,6 +145,6 @@ Từ bản 1.8.0, Mix tự kiểm tra bản mới 30 giây sau khi mở, rồi 6
 ## Hỗ trợ
 
 - Hướng dẫn sử dụng đầy đủ, kèm ảnh từng cửa sổ và bảng xử lý sự cố: **https://mix.minhhien.vn/**
-- Khi Mix gặp lỗi, gửi kèm file `%LOCALAPPDATA%\Mix\error.log` (và `midi.log` nếu lỗi liên quan bàn MIDI).
+- Khi Mix gặp lỗi, gửi kèm file `%LOCALAPPDATA%\Mix\error.log` (thêm `stream.log` nếu lỗi khi livestream / ghi hình, `output.log` nếu lỗi output ra màn hình / LED, `midi.log` nếu lỗi bàn MIDI).
 
 © 2026 Minh Hien Solutions
